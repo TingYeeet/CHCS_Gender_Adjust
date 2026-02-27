@@ -1,0 +1,5 @@
+﻿Disease,Lower threshold (µg/m³),Upper threshold (µg/m³),Cubic Adjusted R²
+Acute sinusitis,19.42,42.57,0.1412
+Allergic rhinitis,12.53,48.18,0.1292
+Upper respiratory infection (URI),12.31,46.95,0.2987
+Influenza,8.2,-,0.1157

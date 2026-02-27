@@ -1,0 +1,6 @@
+﻿Outcome,Linear Adjusted R²,Cubic Adjusted R²,ΔR²,Lower threshold (µg/m³),Upper threshold (µg/m³)
+Overall upper airway diseases (pooled),0.0108,0.0105,-0.0003,12.35,47.08
+Acute sinusitis,0.1281,0.1412,0.0131,19.42,42.57
+Allergic rhinitis,0.1287,0.1292,0.0005,12.53,48.18
+Upper respiratory infection (URI),0.2962,0.2987,0.0025,12.31,46.95
+Influenza,0.1073,0.1157,0.0085,8.2,-

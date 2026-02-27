@@ -1,0 +1,6 @@
+﻿Outcome,Adjusted β (per 1 µg/m³),SE,95% CI,Adjusted R²,P value
+Overall upper airway diseases (pooled),0.0817,0.0256,"[0.032, 0.132]",0.0192,1.4024e-03
+Acute sinusitis,0.0131,0.0049,"[0.003, 0.023]",0.4426,7.7525e-03
+Allergic rhinitis,0.0159,0.0027,"[0.011, 0.021]",0.2591,4.7552e-09
+Upper respiratory infection (URI),0.2744,0.0217,"[0.232, 0.317]",0.5318,3.2894e-34
+Influenza,0.0234,0.0025,"[0.019, 0.028]",0.2027,1.9217e-20

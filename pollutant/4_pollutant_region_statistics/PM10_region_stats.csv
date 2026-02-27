@@ -1,0 +1,5 @@
+﻿Disease,Correlation,R_squared,P_value
+Allergicrhinitis,0.341,0.1164,<0.001
+Influenza,0.271,0.0735,<0.001
+URI,0.502,0.2515,<0.001
+急性Rhinosinusitis,0.313,0.0982,<0.001
